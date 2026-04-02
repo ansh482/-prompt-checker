@@ -37,5 +37,5 @@ if st.button("?? Check My Prompt", use_container_width=True):
         if "IMPROVED_PROMPT:" in raw:
             improved = raw.split("IMPROVED_PROMPT:")[1].strip()
             st.markdown("### ? Your Improved Prompt")
-            st.text_area("Copy this:", improved, height=250)
+    
             st.code(improved, language="text")
